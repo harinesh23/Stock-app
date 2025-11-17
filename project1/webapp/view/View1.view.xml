@@ -1,0 +1,57 @@
+<mvc:View controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+     xmlns:fb="sap.ui.comp.filterbar"
+  xmlns:core="sap.ui.core">
+    <Page id="page" title="{i18n>title}">
+     <fb:FilterBar id="stockFilterBar"
+                  search="onSearch"
+                  filterBarExpanded="true">
+
+        <fb:filterItems>
+            <fb:FilterItem name="Status"
+                           label="Stock Status"
+                           mandatory="false">
+                <fb:control>
+                    <Select id="statusFilter">
+                        <core:Item key="ALL" text="All"/>
+                        <core:Item key="DELIVERED" text="Delivered"/>
+                        <core:Item key="PENDING" text="Pending"/>
+                        <core:Item key="RETURNED" text="Returned"/>
+                    </Select>
+                </fb:control>
+            </fb:FilterItem>
+        </fb:filterItems>
+
+    </fb:FilterBar>
+
+    <Table id="stockTable" items="{stockModel>/stock}">
+        <columns>
+            <Column><Text text="Material"/></Column>
+            <Column><Text text="Quantity"/></Column>
+            <Column><Text text="Status"/></Column>
+        </columns>
+
+        <items>
+            <ColumnListItem>
+                <cells>
+                    <Text text="{stockModel>Material}"/>
+                    <Text text="{stockModel>Quantity}"/>
+                    <ObjectStatus
+                        text="{stockModel>Status}"
+                        state="{= ${stockModel>Status} === 'DELIVERED'
+                                      ? 'Success'
+                                      : ${stockModel>Status} === 'PENDING'
+                                      ? 'Warning'
+                                      : 'Error' }"/>
+                </cells>
+            </ColumnListItem>
+        </items>
+    </Table>
+
+    <Button text="Update Stock"
+            press="onUpdate"
+            type="Emphasized" />
+
+    </Page>
+</mvc:View>

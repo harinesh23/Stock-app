@@ -1,0 +1,35 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+          xmlns="sap.m"
+          xmlns:core="sap.ui.core"
+          controllerName="project1.controller.View2">
+
+<Page title="Update Stock Status">
+
+    <Table items="{stockModel>/stock}">
+        <columns>
+            <Column><Text text="Material"/></Column>
+            <Column><Text text="Qty"/></Column>
+            <Column><Text text="Status"/></Column>
+        </columns>
+
+        <items>
+            <ColumnListItem>
+                <cells>
+                    <Text text="{stockModel>Material}"/>
+                    <Text text="{stockModel>Quantity}"/>
+                    <Select selectedKey="{stockModel>Status}">
+                        <items>
+                            <core:Item key="DELIVERED" text="Delivered"/>
+                            <core:Item key="PENDING" text="Pending"/>
+                            <core:Item key="RETURNED" text="Returned"/>
+                        </items>
+                    </Select>
+                </cells>
+            </ColumnListItem>
+        </items>
+    </Table>
+
+    <Button text="Back" press=".onBack"/>
+</Page>
+
+</mvc:View>

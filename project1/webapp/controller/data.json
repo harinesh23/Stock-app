@@ -1,0 +1,57 @@
+{
+  "stock": [
+    { "Material": "TSHIRT-RED-M",     "Quantity": 120, "Status": "DELIVERED"},
+    { "Material": "TSHIRT-RED-L",     "Quantity": 60,  "Status": "PENDING"},
+    { "Material": "TSHIRT-BLUE-M",    "Quantity": 100, "Status": "RETURNED"},
+    { "Material": "TSHIRT-GREEN-M",   "Quantity": 85,  "Status": "DELIVERED"},
+    { "Material": "TSHIRT-WHITE-M",   "Quantity": 50,  "Status": "PENDING"},
+
+    { "Material": "SHIRT-OXFORD-M",   "Quantity": 200, "Status": "DELIVERED"},
+    { "Material": "SHIRT-OXFORD-L",   "Quantity": 90,  "Status": "DELIVERED"},
+    { "Material": "SHIRT-DENIM-M",    "Quantity": 70,  "Status": "RETURNED"},
+    { "Material": "SHIRT-DENIM-L",    "Quantity": 35,  "Status": "PENDING"},
+    { "Material": "SHIRT-LINEN-M",    "Quantity": 140, "Status": "DELIVERED"},
+
+    { "Material": "JEANS-BLUE-32",    "Quantity": 150, "Status": "PENDING"},
+    { "Material": "JEANS-BLUE-34",    "Quantity": 80,  "Status": "DELIVERED"},
+    { "Material": "JEANS-BLACK-32",   "Quantity": 55,  "Status": "RETURNED"},
+    { "Material": "JEANS-GREY-30",    "Quantity": 60,  "Status": "DELIVERED"},
+    { "Material": "JEANS-WHITE-32",   "Quantity": 30,  "Status": "PENDING"},
+
+    { "Material": "SHORTS-KHAKI-M",   "Quantity": 45,  "Status": "DELIVERED"},
+    { "Material": "SHORTS-KHAKI-L",   "Quantity": 25,  "Status": "RETURNED"},
+    { "Material": "SHORTS-BLACK-M",   "Quantity": 90,  "Status": "DELIVERED"},
+    { "Material": "SHORTS-GREY-L",    "Quantity": 70,  "Status": "PENDING"},
+    { "Material": "SHORTS-RED-M",     "Quantity": 40,  "Status": "RETURNED"},
+
+    { "Material": "JACKET-LEATHER-M", "Quantity": 25,  "Status": "DELIVERED"},
+    { "Material": "JACKET-DENIM-M",   "Quantity": 50,  "Status": "RETURNED"},
+    { "Material": "JACKET-DENIM-L",   "Quantity": 35,  "Status": "DELIVERED"},
+    { "Material": "HOODIE-BLACK-M",   "Quantity": 110, "Status": "PENDING"},
+    { "Material": "HOODIE-GREY-L",    "Quantity": 95,  "Status": "DELIVERED"},
+
+    { "Material": "SOCKS-WHITE",      "Quantity": 800, "Status": "DELIVERED"},
+    { "Material": "SOCKS-BLACK",      "Quantity": 600, "Status": "DELIVERED"},
+    { "Material": "BELT-BROWN",       "Quantity": 120, "Status": "PENDING"},
+    { "Material": "BELT-BLACK",       "Quantity": 110, "Status": "RETURNED"},
+    { "Material": "CAP-RED",          "Quantity": 150, "Status": "DELIVERED"},
+
+    { "Material": "CAP-BLUE",         "Quantity": 130, "Status": "PENDING"},
+    { "Material": "CAP-WHITE",        "Quantity": 95,  "Status": "DELIVERED"},
+    { "Material": "SCARF-WOOL",       "Quantity": 75,  "Status": "RETURNED"},
+    { "Material": "SCARF-SILK",       "Quantity": 32,  "Status": "DELIVERED"},
+    { "Material": "GLOVES-LEATHER",   "Quantity": 48,  "Status": "PENDING"},
+
+    { "Material": "GLOVES-COTTON",    "Quantity": 65,  "Status": "DELIVERED"},
+    { "Material": "SWEATER-WOOL-M",   "Quantity": 55,  "Status": "RETURNED"},
+    { "Material": "SWEATER-WOOL-L",   "Quantity": 25,  "Status": "DELIVERED"},
+    { "Material": "SWEATER-COTTON-M", "Quantity": 85,  "Status": "DELIVERED"},
+    { "Material": "SWEATER-COTTON-L", "Quantity": 35,  "Status": "PENDING"},
+
+    { "Material": "BLAZER-NAVY-40",   "Quantity": 15,  "Status": "DELIVERED"},
+    { "Material": "BLAZER-GREY-42",   "Quantity": 20,  "Status": "PENDING"},
+    { "Material": "BLAZER-BLACK-40",  "Quantity": 10,  "Status": "RETURNED"},
+    { "Material": "TIE-RED",          "Quantity": 75,  "Status": "DELIVERED"},
+    { "Material": "TIE-BLUE",         "Quantity": 65,  "Status": "DELIVERED"}
+  ]
+}
